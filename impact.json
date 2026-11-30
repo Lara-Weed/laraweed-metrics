@@ -1,19 +1,19 @@
 {
-  "asOf": "November 23, 2026",
+  "asOf": "November 30, 2026",
   "scholarUrl": "https://scholar.google.com/citations?user=EVIHrc4AAAAJ&hl=en",
   "altmetricUrl": "https://www.altmetric.com/explorer/highlights?researcher_id%5B%5D=ur.015772061677.94",
   "papers": 16,
   "papersSince": 2020,
   "conferences": 19,
-  "citations": 1058,
+  "citations": 1091,
   "h": 9,
   "i10": 9,
-  "news": 1058,
-  "altmetric": 7611,
+  "news": 1061,
+  "altmetric": 7616,
   "attentionPapers": 13,
   "newsByDoi": {
     "10.1016/j.xcrm.2022.100895": {
-      "news": 524,
+      "news": 526,
       "url": "https://www.altmetric.com/details/141048972"
     },
     "10.1073/pnas.2508293122": {
@@ -21,7 +21,7 @@
       "url": "https://www.altmetric.com/details/181431210"
     },
     "10.1016/j.psychres.2024.115956": {
-      "news": 159,
+      "news": 160,
       "url": "https://www.altmetric.com/details/163945260"
     },
     "10.1186/s13195-024-01411-0": {
@@ -64,15 +64,15 @@
     },
     {
       "year": 2024,
-      "cites": 170
+      "cites": 171
     },
     {
       "year": 2025,
-      "cites": 270
+      "cites": 269
     },
     {
       "year": 2026,
-      "cites": 377
+      "cites": 394
     }
   ],
   "currentYear": 2026
