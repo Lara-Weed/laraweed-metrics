@@ -1,19 +1,19 @@
 {
-  "asOf": "November 30, 2026",
+  "asOf": "December 7, 2026",
   "scholarUrl": "https://scholar.google.com/citations?user=EVIHrc4AAAAJ&hl=en",
   "altmetricUrl": "https://www.altmetric.com/explorer/highlights?researcher_id%5B%5D=ur.015772061677.94",
   "papers": 16,
   "papersSince": 2020,
   "conferences": 19,
-  "citations": 1091,
-  "h": 9,
-  "i10": 9,
-  "news": 1061,
-  "altmetric": 7616,
+  "citations": 1123,
+  "h": 10,
+  "i10": 10,
+  "news": 1065,
+  "altmetric": 7650,
   "attentionPapers": 13,
   "newsByDoi": {
     "10.1016/j.xcrm.2022.100895": {
-      "news": 526,
+      "news": 528,
       "url": "https://www.altmetric.com/details/141048972"
     },
     "10.1073/pnas.2508293122": {
@@ -24,13 +24,13 @@
       "news": 160,
       "url": "https://www.altmetric.com/details/163945260"
     },
+    "10.1152/physrev.00049.2024": {
+      "news": 4,
+      "url": "https://www.altmetric.com/details/186910715"
+    },
     "10.1186/s13195-024-01411-0": {
       "news": 1,
       "url": "https://www.altmetric.com/details/159595710"
-    },
-    "10.1152/physrev.00049.2024": {
-      "news": 2,
-      "url": "https://www.altmetric.com/details/186910715"
     },
     "10.1038/s44294-026-00151-w": {
       "news": 2,
@@ -72,7 +72,7 @@
     },
     {
       "year": 2026,
-      "cites": 394
+      "cites": 410
     }
   ],
   "currentYear": 2026
